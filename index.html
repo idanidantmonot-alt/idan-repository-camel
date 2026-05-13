@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CAMEL MENTALITY | Dark Streetwear</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Camel Mentality – חולצות סטריטוור מיוחדות לאלו שניצחו את המדבר. Dark Cyber Desert Aesthetic." />
+  <meta name="keywords" content="camel mentality, streetwear, חולצות, dark fashion, cyber desert" />
+  <meta name="author" content="Camel Mentality" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="CAMEL MENTALITY | Dark Streetwear" />
+  <meta property="og:description" content="Built for the ones who survive the desert." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yourname.github.io/camel-mentality/" />
+  <meta property="og:image" content="assets/og-image.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== LOADING SCREEN ===== -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-cat">🐱</div>
+      <div class="loader-text">CAMEL MENTALITY</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ===== TOAST CONTAINER ===== -->
+  <div id="toast-container"></div>
+
+  <!-- ===== BLACK CAT CORNER ===== -->
+  <div id="corner-cat" title="Camel Mentality">
+    <svg class="cat-svg" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+      <!-- Cat body -->
+      <ellipse cx="30" cy="38" rx="16" ry="14" fill="#0a0a0a"/>
+      <!-- Cat head -->
+      <circle cx="30" cy="20" r="13" fill="#0a0a0a"/>
+      <!-- Left ear -->
+      <polygon points="18,11 14,2 24,10" fill="#0a0a0a"/>
+      <!-- Right ear -->
+      <polygon points="42,11 46,2 36,10" fill="#0a0a0a"/>
+      <!-- Left eye -->
+      <ellipse class="cat-eye left-eye" cx="25" cy="19" rx="3.5" ry="4" fill="#00ff88"/>
+      <!-- Right eye -->
+      <ellipse class="cat-eye right-eye" cx="35" cy="19" rx="3.5" ry="4" fill="#00ff88"/>
+      <!-- Pupils -->
+      <ellipse cx="25" cy="19" rx="1.2" ry="3" fill="#000"/>
+      <ellipse cx="35" cy="19" rx="1.2" ry="3" fill="#000"/>
+      <!-- Nose -->
+      <polygon points="30,23 28,26 32,26" fill="#1a1a2e"/>
+      <!-- Mouth -->
+      <path d="M28,26 Q30,29 32,26" stroke="#333" stroke-width="0.8" fill="none"/>
+      <!-- Whiskers left -->
+      <line x1="17" y1="24" x2="26" y2="25" stroke="#222" stroke-width="0.8"/>
+      <line x1="16" y1="27" x2="26" y2="26.5" stroke="#222" stroke-width="0.8"/>
+      <!-- Whiskers right -->
+      <line x1="43" y1="24" x2="34" y2="25" stroke="#222" stroke-width="0.8"/>
+      <line x1="44" y1="27" x2="34" y2="26.5" stroke="#222" stroke-width="0.8"/>
+      <!-- Tail -->
+      <path d="M46,42 Q56,35 52,50 Q48,58 44,52" fill="#0a0a0a"/>
+    </svg>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-icon"><i class="fas fa-cat"></i></span>
+        <span class="logo-text">CAMEL MENTALITY</span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" onclick="closeMenu()">Home</a></li>
+        <li><a href="#shop" onclick="closeMenu()">Shop</a></li>
+        <li><a href="#code" onclick="closeMenu()">The Code</a></li>
+        <li><a href="#order" onclick="closeMenu()">Order</a></li>
+        <li>
+          <a href="#cart" onclick="closeMenu()" class="cart-btn">
+            <i class="fas fa-shopping-bag"></i>
+            <span id="cart-count" class="cart-count">0</span>
+          </a>
+        </li>
+        <li><a href="#admin" onclick="closeMenu()" class="admin-link"><i class="fas fa-shield-halved"></i></a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content">
+      <div class="hero-badge">LIMITED DROP 001</div>
+      <h1 class="hero-title">
+        <span class="title-line1">CAMEL</span>
+        <span class="title-line2">MENTALITY</span>
+      </h1>
+      <p class="hero-sub">Built for the ones who survive the desert.</p>
+      <div class="hero-actions">
+        <a href="#shop" class="btn btn-primary">
+          <i class="fas fa-fire"></i> Shop Now
+        </a>
+        <a href="#code" class="btn btn-ghost">
+          The Code <i class="fas fa-arrow-down"></i>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">6+</span><span class="stat-label">Drops</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">∞</span><span class="stat-label">Mentality</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">0</span><span class="stat-label">Compromises</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== THE CAMEL CODE ===== -->
+  <section id="code" class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">PHILOSOPHY</div>
+        <h2 class="section-title">The Camel Code</h2>
+      </div>
+      <div class="code-grid">
+        <div class="code-card" data-index="01">
+          <div class="code-icon"><i class="fas fa-skull"></i></div>
+          <h3>Endure Without Breaking</h3>
+          <p>הגמל שורד את המדבר לא כי הוא בורח ממנו — אלא כי הוא נולד בתוכו. כך אנחנו מתעצבים דרך הלחץ, לא נגדו.</p>
+        </div>
+        <div class="code-card" data-index="02">
+          <div class="code-icon"><i class="fas fa-eye"></i></div>
+          <h3>See What Others Miss</h3>
+          <p>כשכולם עיוורים לחום, אתה רואה את האופק. Camel Mentality היא על ראייה חדה — בלחץ, בחושך, בבלאגן.</p>
+        </div>
+        <div class="code-card" data-index="03">
+          <div class="code-icon"><i class="fas fa-bolt"></i></div>
+          <h3>Move Alone, Move Far</h3>
+          <p>הגמל לא מחכה לעדר. כשאתה יודע לאן אתה הולך, אתה לא צריך אישור. זה המנטליות. זה הבגד.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SHOP SECTION ===== -->
+  <section id="shop" class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">COLLECTION</div>
+        <h2 class="section-title">Drop 001</h2>
+        <p class="section-desc">Limited edition pieces. Once they're gone, they're gone.</p>
+      </div>
+      <div class="products-grid" id="productsGrid">
+        <!-- Products injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CART SECTION ===== -->
+  <section id="cart" class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">YOUR BAG</div>
+        <h2 class="section-title">Order Summary</h2>
+      </div>
+      <div class="cart-wrapper">
+        <div id="cart-empty" class="cart-empty">
+          <i class="fas fa-bag-shopping"></i>
+          <p>הסל שלך ריק</p>
+          <a href="#shop" class="btn btn-ghost btn-sm">Go Shopping</a>
+        </div>
+        <div id="cart-items" class="cart-items"></div>
+        <div id="cart-footer" class="cart-footer" style="display:none;">
+          <div class="cart-total">
+            <span>סה"כ</span>
+            <span id="cart-total-price" class="total-price">₪0</span>
+          </div>
+          <button class="btn btn-primary" onclick="scrollToOrder()">
+            <i class="fas fa-arrow-left"></i> המשך להזמנה
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ORDER FORM SECTION ===== -->
+  <section id="order" class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">CHECKOUT</div>
+        <h2 class="section-title">פרטי הזמנה</h2>
+      </div>
+      <div class="order-wrapper">
+        <div class="order-form-box">
+          <div class="form-group">
+            <label for="fname"><i class="fas fa-user"></i> שם מלא</label>
+            <input type="text" id="fname" placeholder="ישראל ישראלי" autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label for="fphone"><i class="fas fa-phone"></i> טלפון</label>
+            <input type="tel" id="fphone" placeholder="050-0000000" autocomplete="tel" />
+          </div>
+          <div class="form-group">
+            <label for="finsta"><i class="fab fa-instagram"></i> אינסטגרם</label>
+            <input type="text" id="finsta" placeholder="@username" />
+          </div>
+          <div class="form-group">
+            <label for="faddress"><i class="fas fa-location-dot"></i> כתובת למשלוח</label>
+            <input type="text" id="faddress" placeholder="רחוב, עיר, מיקוד" autocomplete="street-address" />
+          </div>
+          <div class="form-group">
+            <label for="fnotes"><i class="fas fa-note-sticky"></i> הערות</label>
+            <textarea id="fnotes" placeholder="הערות נוספות להזמנה..."></textarea>
+          </div>
+          <button class="btn btn-primary btn-full" id="submitOrder" onclick="submitOrder()">
+            <i class="fas fa-paper-plane"></i> שלח הזמנה
+          </button>
+          <p class="form-note">* ההזמנה נשלחת ישירות למותג. נחזור אליך תוך 24 שעות.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ADMIN SECTION ===== -->
+  <section id="admin" class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">ADMIN</div>
+        <h2 class="section-title">לוח בקרה</h2>
+      </div>
+      <div class="admin-login" id="adminLogin">
+        <div class="admin-box">
+          <div class="admin-icon"><i class="fas fa-shield-halved"></i></div>
+          <h3>גישה מנהל</h3>
+          <div class="form-group">
+            <input type="password" id="adminPassword" placeholder="סיסמת מנהל" onkeypress="if(event.key==='Enter') adminLogin()" />
+          </div>
+          <button class="btn btn-primary" onclick="adminLogin()">כניסה</button>
+          <p class="admin-hint">סיסמת ברירת מחדל: <code>camel2024</code></p>
+        </div>
+      </div>
+      <div class="admin-dashboard" id="adminDashboard" style="display:none;">
+        <div class="admin-toolbar">
+          <div class="admin-stats-row" id="adminStats"></div>
+          <button class="btn btn-ghost btn-sm" onclick="adminLogout()"><i class="fas fa-right-from-bracket"></i> יציאה</button>
+        </div>
+        <div id="ordersTable"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">CAMEL MENTALITY</div>
+          <p>Built for the ones who survive the desert.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-nav">
+          <h4>ניווט</h4>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#code">The Code</a></li>
+            <li><a href="#order">Order</a></li>
+          </ul>
+        </div>
+        <div class="footer-info">
+          <h4>מידע</h4>
+          <ul>
+            <li><i class="fas fa-truck"></i> משלוח עד 7 ימי עסקים</li>
+            <li><i class="fas fa-rotate-left"></i> החלפה תוך 14 יום</li>
+            <li><i class="fas fa-shield-halved"></i> תשלום מאובטח</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2024 CAMEL MENTALITY. All Rights Reserved.</span>
+        <span class="footer-cat"><i class="fas fa-cat"></i></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== PRODUCT MODAL ===== -->
+  <div id="productModal" class="modal" onclick="if(event.target===this) closeModal()">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal()"><i class="fas fa-xmark"></i></button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Main JS -->
+  <script src="script.js"></script>
+</body>
+</html>
